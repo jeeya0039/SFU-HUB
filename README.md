@@ -273,3 +273,5 @@ We have implemented code-based unit tests to ensure the reliability and function
 - Ensures all critical functionalities are thoroughly validated
 - The tests allow for clear documentation of expected behaviors
 
+### Credit
+Nicholas Medland​, Evan Feng​, Sean Louie​, Jasleen Kaur, Kandisa Agarwal, Jeeya Khavadia​
